@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sanabil — VEXA Arabic Preview</title>
+  <link rel="preload" as="font" href="/PortfolioManagementSystem/fonts/vexa/VexaArabic-Regular.woff2" type="font/woff2" crossorigin>
+  <style>
+  @font-face{
+    font-family:'VexaArabic';
+    src:url('/PortfolioManagementSystem/fonts/vexa/VexaArabic-Regular.woff2') format('woff2');
+    font-weight:400; font-style:normal; font-display:swap;
+    unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+1EE00-1EEFF;
+  }
+  @font-face{
+    font-family:'VexaArabic';
+    src:url('/PortfolioManagementSystem/fonts/vexa/VexaArabic-Bold.woff2') format('woff2');
+    font-weight:700; font-style:normal; font-display:swap;
+    unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+1EE00-1EEFF;
+  }
+  body{font-family:'VexaArabic','Noto Sans Arabic',system-ui,sans-serif;background:#2D2D2D;color:#fff;margin:0;padding:40px;line-height:1.6}
+  .card{max-width:900px;margin:0 auto;background:#1f1f1f;border-radius:16px;padding:32px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  h1{font-weight:700;margin:0 0 16px;font-size:42px}
+  h2{font-weight:700;margin:24px 0 12px;font-size:28px}
+  p{margin:0 0 12px}
+  .gold{color:#FFC200}
+  .muted{color:#E5E5E5}
+  code{background:#111;color:#FFC200;padding:2px 6px;border-radius:6px}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>معاينة خط <span class="gold">VEXA</span> العربي — سنابل</h1>
+    <p class="muted">إذا ظهر هذا العنوان بشكل مختلف عن الخط الافتراضي، فـ VEXA يعمل بنجاح.</p>
+    <h2>نص تجريبي</h2>
+    <p>سنابل — شراء مُقدَّم من إيراد جاهز بخصم عادل. هذا مثال للنص العربي بخطي: عادي <strong>وعريض</strong>.</p>
+    <p>الأرقام: ٠١٢٣٤٥٦٧٨٩ — 123456789</p>
+    <h2>طريقة الاستخدام في Tally / Jotform</h2>
+    <p>أضف هذا المقتطف في CSS المخصص:</p>
+    <pre><code>@font-face{
+  font-family:'VexaArabic';
+  src:url('https://obaidas.github.io/PortfolioManagementSystem/fonts/vexa/VexaArabic-Regular.woff2') format('woff2');
+  font-weight:400; font-style:normal; font-display:swap;
+  unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+1EE00-1EEFF;
+}
+@font-face{
+  font-family:'VexaArabic';
+  src:url('https://obaidas.github.io/PortfolioManagementSystem/fonts/vexa/VexaArabic-Bold.woff2') format('woff2');
+  font-weight:700; font-style:normal; font-display:swap;
+  unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+1EE00-1EEFF;
+}
+.tally-app :lang(ar), .tally-app [dir="rtl"]{
+  font-family:'VexaArabic','Noto Sans Arabic',system-ui,sans-serif!important;
+}
+</code></pre>
+    <p class="muted">تذكير: على Tally تحتاج <strong>Tally Pro + custom domain</strong> لتفعيل CSS المخصص.</p>
+  </div>
+</body>
+</html>
